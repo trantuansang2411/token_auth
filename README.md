@@ -16,6 +16,7 @@ Dự án API xác thực sử dụng JWT (JSON Web Token) với Node.js, Express
 
 ### 3. Sử dụng token trong Authorization
 ![Sử dụng token trong Postman Authorization header](image-2.png)
+![Sử dụng token trong Postman Authorization header khi hết hạn](image-3.png)
 
 **Mô tả**: Test API với JWT token trong Authorization header của Postman
 
